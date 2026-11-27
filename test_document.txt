@@ -1,0 +1,1 @@
+Artificial intelligence helps computers learn from data. Machine learning is used in fraud detection, healthcare, agriculture, and education. Natural language processing helps computers understand human language.

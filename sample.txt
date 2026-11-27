@@ -1,0 +1,7 @@
+DocuMind AI - Document Intelligence Test
+
+Artificial Intelligence is transforming the world.
+Machine Learning helps computers learn patterns from data.
+Natural Language Processing enables computers to understand human language.
+
+DocuMind AI extracts information from documents and enables intelligent semantic search.
